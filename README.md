@@ -61,7 +61,7 @@ the basic coding standard. All additional checks and sniffs use from another thi
    ```
 
 You can include or exclude relevant directories within `file` elements under `<!-- Paths to check -->` in the PHP_CodeSniffer ruleset above.
-For further reference, please see the PHP_CodeSniffer wiki: https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-ruleset.xml
+For further reference, please see the PHP_CodeSniffer wiki: https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Annotated-Ruleset
 
 ## Usage
 
@@ -82,7 +82,7 @@ For further reference, please see the PHP_CodeSniffer wiki: https://github.com/s
 Rules can be added, excluded or tweaked locally, depending on your preferences. More information on how to do this can
 be found here:
 
-- [Coding Standard Tutorial](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Coding-Standard-Tutorial)
-- [Configuration Options](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Configuration-Options)
-- [Selectively Applying Rules](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset#selectively-applying-rules)
-- [Customisable Sniff Properties](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties)
+- [Coding Standard Tutorial](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Coding-Standard-Tutorial)
+- [Configuration Options](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Configuration-Options)
+- [Selectively Applying Rules](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Annotated-Ruleset#selectively-applying-rules)
+- [Customisable Sniff Properties](https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties)
